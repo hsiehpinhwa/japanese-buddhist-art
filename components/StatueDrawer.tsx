@@ -10,10 +10,10 @@ interface Props {
   onClose: () => void
   onPrev: () => void
   onNext: () => void
-  isMobile?: boolean
+  mobile?: boolean
 }
 
-export default function StatueDrawer({ statue, index, total, onClose, onPrev, onNext, isMobile }: Props) {
+export default function StatueDrawer({ statue, index, total, onClose, onPrev, onNext, mobile }: Props) {
   const eraDisplay = normalizeEra(statue.era)
 
   const rows = [
@@ -25,7 +25,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
     { label: '佛像類型', value: statue.type },
   ]
 
-  if (isMobile) {
+  if (mobile) {
     return (
       <div className="flex flex-col drawer-enter" style={{ background: '#fff', height: '100%' }}>
         {/* Mobile: image top strip */}
@@ -37,7 +37,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
         }}>
           {statue.image_url ? (
             <div style={{ width: '100%', height: '200px', position: 'relative' }}>
-              <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized style={{ padding: '12px' }} />
+              <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized loading="lazy" style={{ padding: '12px' }} />
             </div>
           ) : null}
           {/* Designation badge */}
@@ -122,7 +122,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
         >
           {statue.image_url ? (
             <div style={{ width: '180px', height: '240px', position: 'relative', borderRadius: '2px', overflow: 'hidden' }}>
-              <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized />
+              <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized loading="lazy" />
             </div>
           ) : (
             <div style={{ width: '180px', height: '240px', background: '#ddd6c8', borderRadius: '2px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>

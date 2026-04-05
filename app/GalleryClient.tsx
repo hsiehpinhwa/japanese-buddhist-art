@@ -63,7 +63,7 @@ export default function GalleryClient() {
   }, [filtered])
 
   const drawerOpen = selectedStatue != null
-  const isMobile = useIsMobile()
+  const mobile = useIsMobile() === true  // null (SSR) → false，避免 hydration 閃爍
 
   return (
     <div style={{ minHeight: '100vh', background: '#f2ece0' }}>
@@ -84,8 +84,8 @@ export default function GalleryClient() {
       {/* Main content */}
       <div
         style={{
-          display: isMobile ? 'block' : 'grid',
-          gridTemplateColumns: !isMobile && drawerOpen ? '373px 1fr' : '1fr',
+          display: mobile ? 'block' : 'grid',
+          gridTemplateColumns: !mobile && drawerOpen ? '373px 1fr' : '1fr',
           minHeight: 'calc(100vh - 200px)',
           transition: 'grid-template-columns 0.25s ease',
         }}
@@ -93,11 +93,11 @@ export default function GalleryClient() {
         {/* Timeline */}
         <div
           style={{
-            borderRight: !isMobile && drawerOpen ? '1px solid #d8d0c0' : 'none',
-            overflowY: !isMobile && drawerOpen ? 'auto' : undefined,
-            maxHeight: !isMobile && drawerOpen ? 'calc(100vh - 200px)' : undefined,
-            position: !isMobile && drawerOpen ? 'sticky' : undefined,
-            top: !isMobile && drawerOpen ? '41px' : undefined,
+            borderRight: !mobile && drawerOpen ? '1px solid #d8d0c0' : 'none',
+            overflowY: !mobile && drawerOpen ? 'auto' : undefined,
+            maxHeight: !mobile && drawerOpen ? 'calc(100vh - 200px)' : undefined,
+            position: !mobile && drawerOpen ? 'sticky' : undefined,
+            top: !mobile && drawerOpen ? '41px' : undefined,
           }}
         >
           {filtered.length === 0 ? (
@@ -119,7 +119,7 @@ export default function GalleryClient() {
         </div>
 
         {/* Desktop Drawer */}
-        {!isMobile && drawerOpen && selectedStatue && (
+        {!mobile && drawerOpen && selectedStatue && (
           <div style={{ position: 'sticky', top: '41px', height: 'calc(100vh - 41px)', overflowY: 'auto' }}>
             <StatueDrawer
               statue={selectedStatue}
@@ -134,7 +134,7 @@ export default function GalleryClient() {
       </div>
 
       {/* Mobile Bottom Sheet */}
-      {isMobile && drawerOpen && selectedStatue && (
+      {mobile && drawerOpen && selectedStatue && (
         <>
           {/* Backdrop */}
           <div
@@ -169,7 +169,7 @@ export default function GalleryClient() {
               onClose={() => setSelectedId(null)}
               onPrev={handlePrev}
               onNext={handleNext}
-              isMobile
+              mobile
             />
           </div>
         </>
