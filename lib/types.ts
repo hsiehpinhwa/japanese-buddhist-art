@@ -13,4 +13,10 @@ export interface Statue {
   explanation: string
   image_source: string
   image_url: string
+  // 圖片授權（Wikimedia Commons）；無授權圖時皆為空字串
+  image_author?: string
+  image_license?: string
+  image_license_url?: string
+  image_page?: string
+  image_note?: string
 }

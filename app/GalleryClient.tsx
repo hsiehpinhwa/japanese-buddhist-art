@@ -178,7 +178,7 @@ export default function GalleryClient() {
       {/* Footer */}
       <footer style={{ background: '#1a1510', borderTop: '2px solid #c9a84c', padding: '14px 28px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <span style={{ fontSize: '9px', color: '#5a5040', fontFamily: 'var(--font-noto-sans)', letterSpacing: '0.05em' }}>
-          資料來源：文化廳國指定文化財資料庫・奈良/東京/京都國立博物館・Wikipedia
+          資料來源：文化廳國指定文化財資料庫・奈良/東京/京都國立博物館・Wikipedia｜圖片：Wikimedia Commons 公有領域與 CC 授權作品，作者與授權見各尊說明
         </span>
         <span style={{ fontSize: '9px', color: '#5a5040', fontFamily: 'var(--font-noto-sans)' }}>
           100尊完全版

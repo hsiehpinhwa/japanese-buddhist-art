@@ -2,6 +2,7 @@
 import Image from 'next/image'
 import { Statue } from '@/lib/types'
 import { normalizeEra } from '@/lib/filter'
+import ImageCredit from './ImageCredit'
 
 interface Props {
   statue: Statue
@@ -88,11 +89,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
               {statue.explanation}
             </div>
           )}
-          {statue.image_source && (
-            <div style={{ marginTop: '14px', fontSize: '9px', color: '#bbb', fontFamily: 'var(--font-noto-sans)' }}>
-              圖片來源：{statue.image_source}
-            </div>
-          )}
+          <ImageCredit statue={statue} marginTop="14px" />
         </div>
 
         {/* Navigation */}
@@ -131,7 +128,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
                 <circle cx="8.5" cy="8.5" r="1.5" />
                 <path d="M21 15l-5-5L5 21" />
               </svg>
-              <span style={{ fontSize: '9px', color: '#9a8870', letterSpacing: '0.15em', fontFamily: 'var(--font-noto-sans)' }}>佛像圖片</span>
+              <span style={{ fontSize: '9px', color: '#9a8870', letterSpacing: '0.15em', fontFamily: 'var(--font-noto-sans)' }}>暫無授權圖片</span>
             </div>
           )}
 
@@ -211,12 +208,8 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
             </div>
           )}
 
-          {/* 圖片來源 */}
-          {statue.image_source && (
-            <div style={{ marginTop: '16px', fontSize: '9px', color: '#bbb', fontFamily: 'var(--font-noto-sans)', letterSpacing: '0.05em' }}>
-              圖片來源：{statue.image_source}
-            </div>
-          )}
+          {/* 圖片授權 */}
+          <ImageCredit statue={statue} marginTop="16px" />
         </div>
       </div>
 
