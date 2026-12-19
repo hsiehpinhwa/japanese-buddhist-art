@@ -1,6 +1,7 @@
 'use client'
 import Image from 'next/image'
 import { Statue } from '@/lib/types'
+import { designationLabel } from '@/lib/designation'
 
 interface Props {
   statue: Statue
@@ -26,7 +27,7 @@ function DesignationBadge({ d }: { d: string }) {
       border: '1px solid #c8bfaa', padding: '1px 5px', display: 'inline-block',
       letterSpacing: '0.05em', fontFamily: 'var(--font-noto-sans)',
     }}>
-      重要文化財
+      {designationLabel(d)}
     </span>
   )
 }

@@ -3,6 +3,7 @@ import Image from 'next/image'
 import { Statue } from '@/lib/types'
 import { normalizeEra } from '@/lib/filter'
 import ImageCredit from './ImageCredit'
+import { designationLabel } from '@/lib/designation'
 
 interface Props {
   statue: Statue
@@ -20,7 +21,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
   const rows = [
     { label: '材質', value: statue.material },
     { label: '雕刻師', value: statue.sculptor },
-    { label: '文化財', value: statue.designation === '国宝' ? '國寶' : '重要文化財' },
+    { label: '文化財', value: designationLabel(statue.designation) },
     { label: '收藏地', value: statue.location },
     { label: '都道府縣', value: statue.prefecture },
     { label: '佛像類型', value: statue.type },
@@ -50,7 +51,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
             fontSize: '8px', padding: '3px 8px', letterSpacing: '0.1em',
             fontFamily: 'var(--font-noto-sans)',
           }}>
-            {statue.designation === '国宝' ? '國寶' : '重要文化財'}
+            {designationLabel(statue.designation)}
           </div>
           {/* Close button */}
           <button onClick={onClose} style={{
@@ -143,7 +144,7 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
               fontFamily: 'var(--font-noto-sans)',
             }}
           >
-            {statue.designation === '国宝' ? '國寶' : '重要文化財'}
+            {designationLabel(statue.designation)}
           </div>
         </div>
 
