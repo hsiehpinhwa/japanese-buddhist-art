@@ -19,4 +19,7 @@ export interface Statue {
   image_license_url?: string
   image_page?: string
   image_note?: string
+  // 無授權圖時，外連到可看照片的官方頁（不轉載圖片）
+  photo_link_url?: string
+  photo_link_site?: string
 }

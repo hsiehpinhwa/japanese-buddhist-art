@@ -10,7 +10,18 @@ export default function ImageCredit({ statue, marginTop }: { statue: Statue; mar
   }
 
   if (!statue.image_url) {
-    return <div style={wrap}>本尊暫無可公開使用的授權圖片。</div>
+    return (
+      <div style={wrap}>
+        本尊暫無可公開使用的授權圖片。
+        {statue.photo_link_url && (
+          <div style={{ fontSize: '11px', marginTop: '4px' }}>
+            <a href={statue.photo_link_url} target="_blank" rel="noopener noreferrer" style={linkStyle}>
+              在{statue.photo_link_site || '外部網站'}查看照片 →
+            </a>
+          </div>
+        )}
+      </div>
+    )
   }
   if (!statue.image_page) return null
 

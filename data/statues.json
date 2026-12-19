@@ -481,7 +481,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://online.bunka.go.jp/heritages/detail/149781",
+    "photo_link_site": "文化遺産オンライン"
   },
   {
     "id": 23,
@@ -965,7 +967,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.daigoji.or.jp/archives/cultural_assets/NS001/NS001.html",
+    "photo_link_site": "醍醐寺"
   },
   {
     "id": 45,
@@ -1053,7 +1057,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://ninnaji.jp/about_culturalassets/statue/",
+    "photo_link_site": "仁和寺"
   },
   {
     "id": 49,
@@ -1075,7 +1081,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.eikando.or.jp/mikaeriamida.html",
+    "photo_link_site": "永観堂禅林寺"
   },
   {
     "id": 50,
@@ -1141,7 +1149,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://online.bunka.go.jp/heritages/detail/149711",
+    "photo_link_site": "文化遺産オンライン"
   },
   {
     "id": 53,
@@ -1295,7 +1305,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.ishiyamadera.or.jp/gokaihi/",
+    "photo_link_site": "石山寺"
   },
   {
     "id": 60,
@@ -1361,7 +1373,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.daikakuji.or.jp/precincts/",
+    "photo_link_site": "大覚寺"
   },
   {
     "id": 63,
@@ -1427,7 +1441,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://ganjoujuin.jp/temple_treasures.html",
+    "photo_link_site": "願成就院"
   },
   {
     "id": 66,
@@ -1449,7 +1465,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://ganjoujuin.jp/temple_treasures.html",
+    "photo_link_site": "願成就院"
   },
   {
     "id": 67,
@@ -1559,7 +1577,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.abemonjuin.or.jp/treasure/",
+    "photo_link_site": "安倍文殊院"
   },
   {
     "id": 72,
@@ -1713,7 +1733,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://mitera.org/about/facility",
+    "photo_link_site": "泉涌寺"
   },
   {
     "id": 79,
@@ -1823,7 +1845,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://daihoonji.jp/cultural-heritage/buddhist-statue",
+    "photo_link_site": "大報恩寺"
   },
   {
     "id": 84,
@@ -1867,7 +1891,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.city.kochi.kochi.jp/soshiki/90/cas-state-1201700.html",
+    "photo_link_site": "高知市"
   },
   {
     "id": 86,
@@ -1955,7 +1981,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://www.todaiji.or.jp/information/kanjinsho/",
+    "photo_link_site": "東大寺"
   },
   {
     "id": 90,
@@ -2065,7 +2093,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://kosanji.com/about/",
+    "photo_link_site": "高山寺"
   },
   {
     "id": 95,
@@ -2087,7 +2117,9 @@
     "image_license": "",
     "image_license_url": "",
     "image_page": "",
-    "image_note": ""
+    "image_note": "",
+    "photo_link_url": "https://toji.or.jp/mandala/",
+    "photo_link_site": "東寺"
   },
   {
     "id": 96,
