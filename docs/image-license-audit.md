@@ -2,6 +2,8 @@
 
 ## 核心結論
 
+> **最終狀態（2026-12-20 部署，main = 22433d4）**：正式站 74 尊用 Commons 公有領域／CC 圖、15 尊以佔位圖加外連到官方照片頁、11 尊只有佔位圖；網站上已無未授權圖片。細節見文末「後續」一節。以下為 2026-12-19 稽核當時的紀錄。
+
 - **現用 100 張圖都沒有可公開使用的授權紀錄。** `data/statues.json` 的 `image_source` 只記網站名稱（寺院官網、博物館、部落格、新聞媒體），沒有一筆是 CC 授權或公有領域；有 3 筆連來源都沒記。網頁上寫「圖片來源：○○」只是標出處，不等於取得授權。
 - 佛像本身早已沒有著作權，但**拍佛像的照片另有攝影著作權**（拍攝角度、打光、構圖屬於攝影師的創作）。所以拍攝者沒有明示授權的話，就要當成不能自由使用。⚠️ 這是一般原則，不是法律意見。
 - 在 Wikimedia Commons 找到 **73 尊**的替代圖，每張都向 Commons 查過授權標籤：公有領域 63、CC BY-SA 8、CC BY 1、CC0 1。
@@ -42,7 +44,7 @@
 - **CC BY／BY-SA（9 張）**：必須標出作者、授權名稱，並附授權條款連結。BY-SA 的圖如果經過裁切、調色後再發布，修改後的圖也必須用 BY-SA 授權。
 - **共同點**：要在網頁上逐張顯示作者、授權和 Commons 連結。現在網頁只寫「圖片來源：網站名」，這樣不夠。
 
-## 替換結果（2026-12-19 已在分支套用，未部署）
+## 替換結果（2026-12-19 套用，同日部署為 ed0af7f）
 
 1. 72 張改用 Commons 圖，覆寫 `public/images/NNN.1.jpg`，長邊上限 1600px。#68 原圖就是 Commons 的同一張檔案，所以保留原檔，只補授權資料。
 2. `data/statues.json` 的 73 尊補上 `image_author`、`image_license`、`image_license_url`、`image_page`、`image_note`；`image_source` 改為 `Wikimedia Commons`。
@@ -65,3 +67,52 @@
   - Commons 本身的授權判定是否正確。
   - 公有領域老照片在美國的著作權狀態。⚠️ 此資訊需驗證。
   - #93 的候選圖可能是另一尊像。
+
+## 後續：Commons 重查、外連與 #95（2026-12-20 部署，22433d4）
+
+### Commons 重查 27 尊
+
+限流解除後重跑全部 27 尊（`retry27.py`，27/27 完成）。只有 **#95 東寺講堂大日如来**找到可用圖，其餘 26 尊的結果都不是本尊：別尊（#65、#66 找到阿弥陀；#80 是快慶地蔵；#89 是金戒光明寺石像）、建築外觀（#44、#71、#78）、繪畫（#49、#56），或完全沒有候選。
+
+### #95 換上 Commons 圖（commit 22433d4）
+
+- 檔案：[File:Kyoto_To-ji_Kodo_Innen_7.jpg](https://commons.wikimedia.org/wiki/File:Kyoto_To-ji_Kodo_Innen_7.jpg)，Zairon 攝於 2018-04-10，CC BY-SA 4.0；原圖 3232×4564，縮為 1133×1600。
+- 判定依據：Commons 分類為「Statues of the Gochi Nyorai, Lecture Hall, To-ji」；照片可見五智寶冠、智拳印、附化佛的圓相光背，和本專案解說文一致。⚠️ Commons 說明未寫明是哪一尊，「是中尊大日如来」為目視判斷。
+- 備註：東寺講堂內禁止攝影。這是寺方規定，不影響 CC 授權效力；是否接受由業主決定（已決定採用）。
+
+### 外連官方照片頁（commit 978f5ed）
+
+沒有授權圖的佛像不轉載照片，改在說明欄顯示「在○○查看照片 →」，連到寺院官網、文化遺産オンライン或市政府文化財頁。網址由子代理搜尋，再逐一以 HTTP 重抓核對（200、頁面含像名、頁面有圖）。現有 15 尊：
+
+| # | 佛像 | 連到 |
+|---|---|---|
+| 22 | 東大寺法華堂日光菩薩 | [文化遺産オンライン](https://online.bunka.go.jp/heritages/detail/149781) |
+| 44 | 醍醐寺薬師如来 | [醍醐寺](https://www.daigoji.or.jp/archives/cultural_assets/NS001/NS001.html) |
+| 48 | 仁和寺阿弥陀三尊 | [仁和寺](https://ninnaji.jp/about_culturalassets/statue/) |
+| 49 | 永観堂見返り阿弥陀 | [永観堂禅林寺](https://www.eikando.or.jp/mikaeriamida.html) |
+| 52 | 仁和寺霊明殿薬師 | [文化遺産オンライン](https://online.bunka.go.jp/heritages/detail/149711) |
+| 59 | 石山寺如意輪観音 | [石山寺](https://www.ishiyamadera.or.jp/gokaihi/)（開扉活動頁，可能被撤） |
+| 62 | 大覚寺五大明王 | [大覚寺](https://www.daikakuji.or.jp/precincts/) |
+| 65 | 願成就院毘沙門天 | [願成就院](https://ganjoujuin.jp/temple_treasures.html) |
+| 66 | 願成就院不動明王 | [願成就院](https://ganjoujuin.jp/temple_treasures.html) |
+| 71 | 安倍文殊院文殊 | [安倍文殊院](https://www.abemonjuin.or.jp/treasure/) |
+| 78 | 泉涌寺楊貴妃観音 | [泉涌寺](https://mitera.org/about/facility) |
+| 83 | 大報恩寺六観音 | [大報恩寺](https://daihoonji.jp/cultural-heritage/buddhist-statue) |
+| 85 | 雪蹊寺毘沙門天 | [高知市](https://www.city.kochi.kochi.jp/soshiki/90/cas-state-1201700.html) |
+| 89 | 東大寺五劫思惟阿弥陀 | [東大寺](https://www.todaiji.or.jp/information/kanjinsho/) |
+| 94 | 高山寺明恵上人 | [高山寺](https://kosanji.com/about/) |
+
+（#95 原本也有外連到東寺，換上實圖後移除。）
+
+### 仍只有佔位圖的 11 尊
+
+- **待業主決定**：#84 東福寺金剛力士（候選是活動頁，力士不確定入鏡）、#98 輪王寺慈眼大師（新聞頁，不確定是重文那一尊）。
+- **找不到授權圖也找不到照片頁**：43、45、47、56、77、79、80、86、96。
+- **資料疑點**：#47 專案寫「法界寺薬師如来坐像」，但法界寺薬師是秘佛立像，坐像國寶是阿弥陀如来（[文化遺産オンライン](https://online.bunka.go.jp/heritages/detail/125384)）。⚠️ 此資訊需驗證。#77 清水寺本尊為秘佛，只有前立仏照片。
+
+### 部署與驗證（2026-12-20）
+
+- main 由 ed0af7f 快轉到 22433d4（一般 push，非強推），Vercel 回報 Deployment has completed。
+- 正式站：`095.1.jpg` HTTP 200，sha256 與本機一致；首頁 74 張圖片引用；前端資料含 15 筆外連與 Zairon 標示；實際點開 #49 顯示「在永観堂禅林寺查看照片 →」。
+- 沒驗：其餘 14 個外連只確認資料上線、未逐一在正式站點開；正式站手機版未重看；各外連頁照片是否恰為本尊只抽看數頁。
+- 回退：Vercel 後台切回 ed0af7f 的部署，或對 main `git revert 22433d4 978f5ed`。
