@@ -40,6 +40,13 @@ export default function ImageCredit({ statue, marginTop }: { statue: Statue; mar
         Wikimedia Commons
       </a>
       {statue.image_note && <div>{statue.image_note}</div>}
+      {statue.photo_link_url && (
+        <div style={{ fontSize: '11px', marginTop: '4px' }}>
+          <a href={statue.photo_link_url} target="_blank" rel="noopener noreferrer" style={linkStyle}>
+            在{statue.photo_link_site || '外部網站'}查看佛像照片 →
+          </a>
+        </div>
+      )}
     </div>
   )
 }

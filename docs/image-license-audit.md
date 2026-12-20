@@ -132,3 +132,32 @@
 解說的出處：法華寺取自觀光廳多言語解說文 R1-00966；神護寺取自京都市觀光協會「多宝塔特別公開」頁；行信取自觀光廳「夢殿」解說；快慶地藏取自國指定文化財等データベース 201/3940。
 
 未驗證：善勝寺位於群馬縣前橋市，只有 Commons 說明一個來源；神護寺像的「平安時代前期」，官方只寫「平安」；PD-Japan-oldphoto 照片在美國的著作權狀態。
+
+## 後續：22 尊改放佛堂或寺院的授權照片（2026-12-20）
+
+剩下 22 尊找不到本尊的自由授權照片。依使用者決定，改放供奉佛像的佛堂或所屬寺院的 Commons 授權照片：卡片和詳細頁的圖上標「佛堂」小標，圖說註明「非佛像本身」，原有的外連照片頁保留（顯示為「查看佛像照片」）。資料欄位 `image_is_hall: true`。
+
+| 編號 | 照片內容 | 作者 | 授權 | Commons |
+|---|---|---|---|---|
+| 22 | 東大寺ミュージアム（本像展示處）外觀 | Abasaa | 公有領域 | https://commons.wikimedia.org/wiki/File:Todaiji_Culture_Center.JPG |
+| 44 | 醍醐寺金堂；本像現藏醍醐寺靈寶館 | lumoplank | CC0 | https://commons.wikimedia.org/wiki/File:Bishamondo_and_Daigo-ji,_Kyoto_-_Daigoji7322.jpg |
+| 47 | 法界寺境內佛堂 | 663highland | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Hokaiji04s1408.jpg |
+| 48 | 仁和寺金堂；本像為舊金堂本尊，現藏仁和寺靈寶館 | Bigjap | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:NINNAJI-kondo-01.jpg |
+| 49 | 永觀堂禪林寺阿彌陀堂 | Zairon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kyoto_Eikan-do_Zenrin-ji_Amida_Hall_1.jpg |
+| 52 | 自宸殿望向仁和寺靈明殿 | DimiTalen | CC0 | https://commons.wikimedia.org/wiki/File:View_towards_Reimeiden_across_Shinden,_Ninna-ji,_Kyoto,_2016.jpg |
+| 56 | 安樂壽院境內 | 663highland | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Anrakujuin01n3900.jpg |
+| 59 | 石山寺本堂內部 | Zairon | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Otsu_Ishiyama-dera_Hondo_Interior_2.jpg |
+| 62 | 大覺寺五大堂入口 | Yanajin33 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Daikaku-ji_Buddhist_Temple_-_Entrance_for_Godai-d%C3%B4.jpg |
+| 65 | 願成就院大御堂 | 文屋将監 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ganj%C5%8Dju-in_%C5%8Cmid%C5%8D.jpg |
+| 66 | 願成就院境內佛堂 | 文屋将監 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ganj%C5%8Dju-in_Hond%C5%8D.jpg |
+| 71 | 安倍文殊院本堂 | Tawashi2006 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Abe_Monjuin_Hondo01.jpg |
+| 78 | 泉涌寺楊貴妃觀音堂 | KENPEI | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Sennyuji_yokihi_kannondo.jpg |
+| 79 | 東寺御影堂（大師堂） | KENPEI | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Toji-Daishido.jpg |
+| 80 | 東大寺念佛堂 | Sha-shin4 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%BF%B5%E4%BB%8F%E5%A0%82.jpg |
+| 83 | 大報恩寺本堂 | ＋－ | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Daihouonji_Hondo.jpg |
+| 84 | 京都萬壽寺 | Drnakain | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Manju-ji_Main_Building.JPG |
+| 85 | 雪蹊寺境內 | Reggaeman | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sekkeiji_02.JPG |
+| 86 | 覺園寺山門 | Urashimataro | 公有領域 | https://commons.wikimedia.org/wiki/File:Kakuonji_gate.jpg |
+| 89 | 東大寺勸進所 | Tamachatora | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8B%A7%E9%80%B2%E6%89%80_-_panoramio.jpg |
+| 94 | 高山寺石水院 | 663highland | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Sekisuiin_Kozanji_Kyoto_Kyoto01s5s4592.jpg |
+| 98 | 輪王寺三佛堂 | Stanislaus | 公有領域 | https://commons.wikimedia.org/wiki/File:Rinnoji_sanbutsudo.jpg |
