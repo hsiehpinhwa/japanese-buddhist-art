@@ -202,3 +202,7 @@
 - 法金剛院十一面観音：只有京都観光Navi 一個來源。
 - PD-Japan-oldphoto 照片在美國的公有領域地位。
 
+
+## 後續：#80 浄瑠璃寺吉祥天換高解析照片（2026-12-20）
+
+原圖 586×839（1909 年舊照）換為土門拳攝影的全身照（Commons 原檔 1333×2048，本站存 1041×1600）。File:Domon_Ken_-_Kichijōten_Jōruri-ji.jpg，授權模板 PD-old-100／PD-Japan-oldphoto，Commons 記載出處為『日本の彫刻 第5巻』（美術出版社、1952）。同分類另有 3816×6324 的「Goddess Saravati (Japan).jpg」，是吉祥天畫像而非本像，不採用。⚠️ 出處書名為 Commons 上傳者所記，未對原書核對。
