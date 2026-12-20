@@ -3,7 +3,6 @@ import Image from 'next/image'
 import { Statue } from '@/lib/types'
 import { normalizeEra } from '@/lib/filter'
 import ImageCredit from './ImageCredit'
-import HallBadge from './HallBadge'
 import { designationLabel } from '@/lib/designation'
 
 interface Props {
@@ -41,7 +40,6 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
           {statue.image_url ? (
             <div style={{ width: '100%', height: '200px', position: 'relative' }}>
               <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized loading="lazy" style={{ padding: '12px' }} />
-              {statue.image_is_hall && <HallBadge />}
             </div>
           ) : null}
           {/* Designation badge */}
@@ -123,7 +121,6 @@ export default function StatueDrawer({ statue, index, total, onClose, onPrev, on
           {statue.image_url ? (
             <div style={{ width: '180px', height: '240px', position: 'relative', borderRadius: '2px', overflow: 'hidden' }}>
               <Image src={statue.image_url} alt={statue.name_ja} fill className="object-contain" unoptimized loading="lazy" />
-              {statue.image_is_hall && <HallBadge />}
             </div>
           ) : (
             <div style={{ width: '180px', height: '240px', background: '#ddd6c8', borderRadius: '2px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>

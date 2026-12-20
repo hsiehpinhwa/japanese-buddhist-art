@@ -19,8 +19,6 @@ export interface Statue {
   image_license_url?: string
   image_page?: string
   image_note?: string
-  // 圖片拍的是供奉本尊的佛堂或寺院，不是佛像本身
-  image_is_hall?: boolean
   // 無授權圖時，外連到可看照片的官方頁（不轉載圖片）
   photo_link_url?: string
   photo_link_site?: string

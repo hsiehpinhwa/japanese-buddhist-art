@@ -2,7 +2,6 @@
 import Image from 'next/image'
 import { Statue } from '@/lib/types'
 import { designationLabel } from '@/lib/designation'
-import HallBadge from './HallBadge'
 
 interface Props {
   statue: Statue
@@ -69,9 +68,7 @@ export default function StatueCard({ statue, active, onClick }: Props) {
             unoptimized
             loading="lazy"
           />
-        ) : null}
-        {statue.image_url && statue.image_is_hall && <HallBadge size="sm" />}
-        {statue.image_url ? null : (
+        ) : (
           <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b8a888" strokeWidth="1">
               <rect x="3" y="3" width="18" height="18" rx="1" />

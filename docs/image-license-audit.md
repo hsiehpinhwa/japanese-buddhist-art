@@ -161,3 +161,44 @@
 | 89 | 東大寺勸進所 | Tamachatora | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8B%A7%E9%80%B2%E6%89%80_-_panoramio.jpg |
 | 94 | 高山寺石水院 | 663highland | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Sekisuiin_Kozanji_Kyoto_Kyoto01s5s4592.jpg |
 | 98 | 輪王寺三佛堂 | Stanislaus | 公有領域 | https://commons.wikimedia.org/wiki/File:Rinnoji_sanbutsudo.jpg |
+
+## 後續：22 尊佛堂照片改為有佛像本身照片的國寶／重文（2026-12-20）
+
+上一節放佛堂照片的 22 尊，依使用者決定整尊替換為 Commons 上有佛像本身自由授權照片的國寶或重文。指定與所有者逐尊對文化遺産オンライン詳細頁核對；照片授權讀 Commons 原始模板（19 張 PD-Japan-oldphoto、2 張 CC BY-SA、0 張不明）。佛堂小標元件與 `image_is_hall` 欄位一併移除。
+
+| 編號 | 新佛像 | 指定 | 文化遺産オンライン | 照片 |
+|---|---|---|---|---|
+| 22 | 聖林寺十一面観音立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/177812 | https://commons.wikimedia.org/wiki/File:Shorinji_Temple_Eleven-Headed_Kwannon_(241).jpg（Public domain） |
+| 44 | 獅子窟寺薬師如来坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/188816 | https://commons.wikimedia.org/wiki/File:Yakushi_Nyorai_Shishikutsuji1.JPG（Public domain） |
+| 47 | 法界寺阿弥陀如来坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125384 | https://commons.wikimedia.org/wiki/File:AMIDA_(Amid%C3%A0va,_sanscrit),_%E2%85%A8_siecle_(Ahukkaiji-Yamashiro),_Histoire_de_l%27art_du_Japon_(31).jpg（Public domain） |
+| 48 | 広隆寺講堂阿弥陀如来坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/159115 | https://commons.wikimedia.org/wiki/File:Koryuji_Monastery_Amida_of_the_Kodo_(272).jpg（Public domain） |
+| 49 | 平等院雲中供養菩薩像 | 国宝 | https://online.bunka.go.jp/heritages/detail/188796 | https://commons.wikimedia.org/wiki/File:Byodoin_bosatsu_1.jpg（Public domain） |
+| 52 | 法隆寺金堂毘沙門天立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125474 | https://commons.wikimedia.org/wiki/File:Horyuji_Monastery_Bishamonten_and_Kichijoten_of_Kondo_(330).jpg（Public domain） |
+| 56 | 臼杵磨崖仏 | 国宝 | https://online.bunka.go.jp/heritages/detail/149871 | https://commons.wikimedia.org/wiki/File:Usuki_sekibutsu_furuzono_dainichi_2.jpg（CC BY-SA 4.0） |
+| 59 | 園城寺新羅明神坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/148348 | https://commons.wikimedia.org/wiki/File:Statue_of_shinra_myojin,_Mii-dera.jpg（Public domain） |
+| 62 | 向源寺十一面観音立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125424 | https://commons.wikimedia.org/wiki/File:Kwannondo_Temple_Eleven-Head_Kwannon_(278).jpg（Public domain） |
+| 65 | 東大寺僧形八幡神坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125464 | https://commons.wikimedia.org/wiki/File:Todaiji_Monastery_Hachiman_by_Kaikei_(420).jpg（Public domain） |
+| 66 | 興福寺東金堂維摩居士坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125394 | https://commons.wikimedia.org/wiki/File:Yuima_Tokondo_Kofukuji.jpg（Public domain） |
+| 71 | 興福寺東金堂文殊菩薩坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/159125 | https://commons.wikimedia.org/wiki/File:Eastern_Golden_Hall_Kofukuji_Monju_Bosatsu.jpg（CC BY-SA 3.0） |
+| 78 | 興福寺南円堂法相六祖坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/148318 | https://commons.wikimedia.org/wiki/File:Kofukuji_Monastery_Hosso_Patriarchs_of_Nanendo_I_(407).jpg（Public domain） |
+| 79 | 興福寺東金堂十二神将立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/203559 | https://commons.wikimedia.org/wiki/File:Twelve_Generals_(Basara)_Tokondo_Kofukuji.jpg（Public domain） |
+| 80 | 浄瑠璃寺吉祥天立像 | 重要文化財 | https://online.bunka.go.jp/heritages/detail/162625 | https://commons.wikimedia.org/wiki/File:Kichijoten_(Joruriji).jpg（Public domain） |
+| 83 | 法金剛院十一面観音坐像 | 重要文化財 | https://online.bunka.go.jp/heritages/detail/162465 | https://commons.wikimedia.org/wiki/File:KWANNON_AUX_ONZE_FACES_(Avalokitesnwera-Ikadas,_sanscrit),_%E2%85%A9%E2%85%A3_siecle_(Hokongauin-Kyauto),_Histoire_de_l%27art_du_Japon_(41).jpg（Public domain） |
+| 84 | 蓮華王院（三十三間堂）千手観音立像（千体仏） | 国宝 | https://online.bunka.go.jp/heritages/detail/447580 | https://commons.wikimedia.org/wiki/File:Senju_Kannon_Sanjusangendo.jpg（Public domain） |
+| 85 | 興福寺東金堂四天王立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/188756 | https://commons.wikimedia.org/wiki/File:Kofukuji_Monastery_Jikokuten_of_Tokondo_(306).jpg（Public domain） |
+| 86 | 東大寺弥勒仏坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/207229 | https://commons.wikimedia.org/wiki/File:Todaiji_Monastery_Miroku_(266).jpg（Public domain） |
+| 89 | 法隆寺地蔵菩薩立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/177872 | https://commons.wikimedia.org/wiki/File:Jizo_Bosatsu_Horyuji.JPG（Public domain） |
+| 94 | 法隆寺夢殿道詮律師坐像 | 国宝 | https://online.bunka.go.jp/heritages/detail/159165 | https://commons.wikimedia.org/wiki/File:Dosen_Yumedono_Horyuji.jpg（Public domain） |
+| 98 | 観音寺十一面観音立像 | 国宝 | https://online.bunka.go.jp/heritages/detail/125627 | https://commons.wikimedia.org/wiki/File:ElevenFaced_Kannon_Kannonji.JPG（Public domain） |
+
+**解說出處**（每句原文都以 curl 抓原頁、去標籤後比對；興福寺、法隆寺官網憑證有問題，改用瀏覽器讀取）：
+- 文化廳解說：獅子窟寺、法隆寺毘沙門天、臼杵磨崖仏、東大寺弥勒仏、夢殿（道詮）、三十三間堂千体仏（kunishitei 201/3514）
+- 寺院官網：東大寺（information/kanjinsho、annual/hibutsu）、興福寺（property/b-0027、0030、0035、0038、0039）、平等院（learn/sculpture）、三井寺（treasure/abinusttp/02.htm）、三十三間堂（statue/sentaisenju）、聖林寺（about/kokuho-juichimenkannon）、法隆寺（garan/daihozoin）
+- 自治體／觀光官網：木津川市（吉祥天）、京都観光Navi（法界寺 456、法金剛院 459）、長浜米原観光協会、滋賀縣 biwako-visitors（向源寺）、京田辺市、京都府山城広域振興局（観音寺）
+- 東京國立博物館新聞稿 r_press/242.pdf（法隆寺地蔵「平安時代・9世紀」）
+
+**待驗證** ⚠️：
+- 広隆寺講堂阿弥陀、興福寺東金堂四天王、法隆寺道詮：官方只寫「平安時代」，本站歸「平安時代前期」是依通說，尚未找到官方原文。
+- 法金剛院十一面観音：只有京都観光Navi 一個來源。
+- PD-Japan-oldphoto 照片在美國的公有領域地位。
+
